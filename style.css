@@ -78,6 +78,7 @@ nav a:hover { color: var(--amarelo); border-color: var(--amarelo); }
 /* 5. BOTÕES E ANIMAÇÕES */
 .botoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 24px; }
 .botao {
+  display: inline-block; text-align: center;
   position: relative; overflow: hidden;
   padding: 13px 26px;
   border: 2px solid transparent; border-radius: 50px;
@@ -277,3 +278,5 @@ nav a[aria-current="page"] { color: var(--amarelo); border-color: var(--amarelo)
 /* A faixa de contato da página de serviços não tem mascote ao lado */
 .pagina-servicos .contato { display: block; text-align: center; }
 .pagina-servicos .contato h2 { margin-bottom: 20px; }
+
+.chamada-serv .promo-faixa { margin-bottom: 24px; }
