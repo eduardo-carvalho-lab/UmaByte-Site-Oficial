@@ -2,7 +2,7 @@
 
 Site de uma página da **UmaByte**, serviço de manutenção e montagem de computadores e desenvolvimento de sites na Zona Leste de São Paulo.
 
-🔗 **Ver ao vivo:** https://github.com/eduardo-carvalho-lab/UmaByte-Site-Oficial
+🔗 **Ver ao vivo:** https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/
 
 ![Prévia do site no computador](docs/previa-pc.png)
 
@@ -10,7 +10,8 @@ Site de uma página da **UmaByte**, serviço de manutenção e montagem de compu
 - Layout responsivo, para PC e celular
 - Botões com animações em CSS (subir, brilho e pulsar)
 - Paleta de cores baseada na identidade visual da marca
-- Seções: início, serviços, portfólio, diferenciais e contato
+- Página inicial: início, serviços, portfólio, diferenciais e contato
+- Página de serviços e valores, com filtros, promoção, orçamento montado na hora e mensagem pronta para o direct
 
 ## Tecnologias
 HTML5 • CSS3 (Flexbox, Grid, variáveis, `@keyframes`, `@media`)
@@ -23,7 +24,9 @@ Não precisa instalar nada.
 
 ## Estrutura
 ```
-index.html   → textos e estrutura
+index.html   → página inicial
+servicos.html → serviços, valores e orçamento
+servicos.js  → botões interativos e cálculo do total
 style.css    → cores, layout e animações
 img/         → logo e artes
 docs/        → prévias usadas neste README
