@@ -2,7 +2,7 @@
 
 Site de uma página da **UmaByte**, serviço de manutenção e montagem de computadores e desenvolvimento de sites na Zona Leste de São Paulo.
 
-🔗 **Ver ao vivo:** https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/
+🔗 **Ver ao vivo:** (https://eduardo-carvalho-lab.github.io/UmaByte-Site-Oficial/)
 
 ![Prévia do site no computador](docs/previa-pc.png)
 
