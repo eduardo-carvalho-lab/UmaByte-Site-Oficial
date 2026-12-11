@@ -15,7 +15,7 @@ html { scroll-behavior: smooth; }
 body {
   background: var(--fundo);
   color: var(--branco);
-  font-family: "Barlow", "Segoe UI", Roboto, Arial, sans-serif;
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
   line-height: 1.6;
 }
 img { max-width: 100%; display: block; }
@@ -178,3 +178,102 @@ footer img { width: 110px; height: auto; margin: 0 auto 8px; }
   filter: drop-shadow(3px 0 0 var(--branco)) drop-shadow(-3px 0 0 var(--branco))
           drop-shadow(0 3px 0 var(--branco)) drop-shadow(0 -3px 0 var(--branco));
 }
+
+/* ===== PÁGINA DE SERVIÇOS ===== */
+button.botao { font: inherit; font-weight: 800; text-transform: uppercase; cursor: pointer; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+nav a[aria-current="page"] { color: var(--amarelo); border-color: var(--amarelo); }
+
+.serv-topo {
+  max-width: none;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 32px;
+  background: linear-gradient(135deg, var(--coral), #ff7a5c 45%, var(--painel) 100%);
+}
+.serv-topo > div {
+  background: var(--fundo); border: 2px solid var(--roxo); border-radius: 20px;
+  padding: 28px 24px; text-align: center; flex: 0 1 560px;
+}
+.serv-topo h1 { font-size: clamp(2.2rem, 8vw, 3.6rem); font-style: italic; font-weight: 900; line-height: 1.1; margin: 6px 0 10px; }
+.serv-topo h1 span { color: var(--lilas); }
+.serv-topo .pose { width: min(240px, 55%); margin: 0; }
+
+.filtros { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 36px; }
+.filtro {
+  font: inherit; font-weight: 800; color: var(--branco); cursor: pointer;
+  background: var(--painel); border: 2px solid var(--roxo); border-radius: 50px; padding: 10px 24px;
+  transition: transform .2s, border-color .2s, background .2s;
+}
+.filtro:hover, .filtro:focus-visible { transform: translateY(-3px); border-color: var(--amarelo); }
+.filtro.ativo { background: var(--amarelo); color: var(--fundo); border-color: var(--amarelo); }
+
+.grade-servicos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px 24px; }
+.servico {
+  position: relative; display: flex; flex-direction: column;
+  background: var(--painel); border: 2px solid var(--roxo); border-radius: 16px; padding: 26px 24px;
+  transition: transform .25s, border-color .25s, box-shadow .25s;
+}
+.servico[hidden] { display: none; }
+.servico:hover { transform: translateY(-6px); border-color: var(--amarelo); }
+.servico.selecionado { border-color: var(--amarelo); box-shadow: 0 0 0 4px rgba(255, 204, 83, .3); }
+.servico h3 { color: var(--amarelo); text-transform: uppercase; line-height: 1.3; margin: 8px 0; }
+.servico p { flex: 1; margin-bottom: 16px; }
+.servico .botao { width: 100%; }
+.servico.selecionado .botao { background: var(--amarelo); color: var(--fundo); }
+.preco { font-size: 1.4rem; margin-bottom: 16px; }
+.preco strong { font-size: 2rem; font-weight: 900; }
+.preco s { color: var(--lilas); margin-right: 8px; }
+.preco em { font-style: normal; font-weight: 700; color: var(--lilas); }
+.promo { background: linear-gradient(145deg, #4a1d73, var(--painel)); border-color: var(--amarelo); }
+.fita {
+  position: absolute; top: -14px; right: 18px; transform: rotate(3deg);
+  background: var(--coral); color: #fff; font-weight: 900; font-size: .8rem; text-transform: uppercase;
+  padding: 6px 14px; border-radius: 8px;
+}
+@media (min-width: 900px) { .promo { grid-column: span 2; } }
+
+.resumo { max-width: 760px; }
+.resumo-caixa { background: var(--painel); border: 2px solid var(--roxo); border-radius: 20px; padding: 28px; }
+.vazio { text-align: center; color: var(--lilas); }
+#itens { list-style: none; }
+#itens li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid rgba(185, 140, 240, .3); }
+#itens li span:nth-child(2) { margin-left: auto; font-weight: 700; }
+.remover { background: none; border: 0; color: var(--coral); font-size: 1.1rem; cursor: pointer; padding: 4px 10px; border-radius: 8px; transition: background .2s; }
+.remover:hover, .remover:focus-visible { background: rgba(245, 66, 66, .2); }
+.aviso-promo { margin-top: 16px; padding: 12px; text-align: center; background: rgba(255, 204, 83, .15); border: 2px dashed var(--amarelo); border-radius: 12px; }
+.combinar { margin-top: 12px; color: var(--lilas); }
+.total { margin-top: 16px; font-size: 1.3rem; text-align: right; }
+.total strong { display: inline-block; font-size: 2.2rem; font-weight: 900; color: var(--amarelo); }
+.pop { animation: pop .35s; }
+@keyframes pop { 50% { transform: scale(1.25); } }
+.nota { margin-top: 16px; font-size: .9rem; color: var(--lilas); text-align: center; }
+.resumo .escuro { border-color: var(--roxo); }
+
+.barra {
+  position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 20;
+  display: flex; align-items: center; gap: 14px; white-space: nowrap;
+  background: var(--amarelo); color: var(--fundo); font-weight: 800;
+  padding: 12px 22px; border-radius: 50px; box-shadow: 0 10px 24px rgba(0, 0, 0, .5);
+  transition: transform .2s;
+}
+.barra[hidden] { display: none; }
+.barra:hover, .barra:focus-visible { transform: translateX(-50%) translateY(-4px); }
+@media (max-width: 480px) { .barra-ver { display: none; } }
+.aviso-copia {
+  position: fixed; left: 50%; bottom: 90px; z-index: 30; transform: translate(-50%, 20px);
+  background: var(--roxo); color: #fff; font-weight: 700; padding: 12px 22px; border-radius: 12px;
+  opacity: 0; pointer-events: none; transition: opacity .3s, transform .3s;
+}
+.aviso-copia.mostra { opacity: 1; transform: translate(-50%, 0); }
+
+/* Ligação com a página inicial */
+.chamada-serv { margin-top: 36px; text-align: center; }
+.promo-faixa {
+  display: inline-block; margin-bottom: 20px; padding: 12px 22px; font-weight: 700;
+  background: rgba(255, 204, 83, .15); border: 2px dashed var(--amarelo); border-radius: 14px;
+  transition: transform .2s, background .2s;
+}
+.promo-faixa:hover, .promo-faixa:focus-visible { transform: translateY(-3px); background: rgba(255, 204, 83, .28); }
+
+/* A faixa de contato da página de serviços não tem mascote ao lado */
+.pagina-servicos .contato { display: block; text-align: center; }
+.pagina-servicos .contato h2 { margin-bottom: 20px; }
