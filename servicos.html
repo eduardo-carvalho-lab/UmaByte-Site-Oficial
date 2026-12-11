@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Serviços e valores | UmaByte</title>
+  <meta name="description" content="Diagnóstico, limpeza, promoção e outros serviços de manutenção de PCs e criação de sites da UmaByte. Monte seu orçamento na hora.">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,700;0,800;0,900;1,800;1,900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-servicos">
+
+  <!-- TOPO: mesmo menu do site, com "Serviços" marcado como página atual -->
+  <header class="topo">
+    <a class="marca" href="index.html">
+      <img src="img/logo.webp" alt="" width="52" height="59">
+      <span>Uma<b>Byte</b></span>
+    </a>
+    <nav>
+      <a href="index.html#inicio">Início</a>
+      <a href="servicos.html" aria-current="page">Serviços</a>
+      <a href="index.html#portfolio">Portfólio</a>
+      <a href="index.html#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- CABEÇALHO DA PÁGINA -->
+    <section class="serv-topo">
+      <div>
+        <p class="lema">Serviços e valores</p>
+        <h1>Monte seu <span>orçamento</span></h1>
+        <p class="serv-texto">Escolha o que você precisa, veja o total na hora e mande tudo pronto no direct.</p>
+      </div>
+      <img class="pose" src="img/curioso.webp" alt="Byte, mascote da UmaByte, espiando" width="535" height="548">
+    </section>
+
+    <!-- FILTROS -->
+    <section class="serv-lista" id="lista">
+      <div class="filtros" role="group" aria-label="Filtrar serviços">
+        <button class="filtro ativo" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button class="filtro" data-filtro="pc" aria-pressed="false">💻 Computadores</button>
+        <button class="filtro" data-filtro="site" aria-pressed="false">🌐 Sites</button>
+      </div>
+
+      <div class="grade-servicos">
+
+        <!-- PROMOÇÃO -->
+        <article class="servico promo" data-id="promo" data-cat="pc">
+          <span class="fita">Promoção</span>
+          <div class="icone" aria-hidden="true">⚡</div>
+          <h3>Diagnóstico + Limpeza + Formatação</h3>
+          <p>O combo completo: descobrimos o problema e deixamos o PC limpo por dentro.</p>
+          <div class="preco"><s>R$ 75</s> <strong>R$ 50</strong></div>
+          <button class="botao amarelo alternar" aria-pressed="false">Quero a promoção</button>
+        </article>
+
+        <!-- SERVIÇOS COM VALOR FIXO -->
+        <article class="servico" data-id="diagnostico" data-cat="pc" data-nome="Diagnóstico" data-preco="30">
+          <div class="icone" aria-hidden="true">🔍</div>
+          <h3>Diagnóstico</h3>
+          <p>Avaliamos o computador para descobrir o que está errado e dizer o que precisa ser feito.</p>
+          <div class="preco"><strong>R$ 30</strong></div>
+          <button class="botao roxo alternar" aria-pressed="false">Adicionar</button>
+        </article>
+
+        <article class="servico" data-id="limpeza" data-cat="pc" data-nome="Limpeza" data-preco="30">
+          <div class="icone" aria-hidden="true">🧹</div>
+          <h3>Limpeza</h3>
+          <p>Remoção de poeira e limpeza interna para o PC trabalhar mais fresco e silencioso.</p>
+          <div class="preco"><strong>R$ 30</strong></div>
+          <button class="botao roxo alternar" aria-pressed="false">Adicionar</button>
+        </article>
+
+        <!-- SERVIÇOS A COMBINAR (troque por valores quando definir) -->
+        <article class="servico" data-id="formatacao" data-cat="pc" data-nome="Formatação e instalação de programas">
+          <div class="icone" aria-hidden="true">💽</div>
+          <h3>Formatação e programas</h3>
+          <p>Sistema novo, drivers e programas instalados para você já sair usando.</p>
+          <div class="preco"><em>R$ 15</em></div>
+          <button class="botao roxo alternar" aria-pressed="false">Adicionar</button>
+        </article>
+
+        <article class="servico" data-id="upgrade" data-cat="pc" data-nome="Upgrade de peças">
+          <div class="icone" aria-hidden="true">🚀</div>
+          <h3>Upgrade de peças</h3>
+          <p>Mais memória, SSD e outras melhorias para dar fôlego ao seu computador.</p>
+          <div class="preco"><em>R$ 50</em></div>
+          <button class="botao roxo alternar" aria-pressed="false">Adicionar</button>
+        </article>
+
+        <article class="servico" data-id="montagem" data-cat="pc" data-nome="Montagem de PC">
+          <div class="icone" aria-hidden="true">🖥️</div>
+          <h3>Montagem de PC</h3>
+          <p>Seu setup montado do zero, com as peças certas para o seu uso e o seu orçamento.</p>
+          <div class="preco"><em>R$ 150</em></div>
+          <button class="botao roxo alternar" aria-pressed="false">Adicionar</button>
+        </article>
+
+        <article class="servico" data-id="site" data-cat="site" data-nome="Criação de site">
+          <div class="icone" aria-hidden="true">🌐</div>
+          <h3>Criação de site</h3>
+          <p>Site moderno, responsivo e otimizado para o seu negócio, de uma página ou mais.</p>
+          <div class="preco"><em>R$ 40</em></div>
+          <button class="botao roxo alternar" aria-pressed="false">Adicionar</button>
+        </article>
+
+        <article class="servico" data-id="portfolio" data-cat="site" data-nome="Site portfólio">
+          <div class="icone" aria-hidden="true">🎨</div>
+          <h3>Site portfólio</h3>
+          <p>Uma página para mostrar seus trabalhos, com a sua identidade e botões animados.</p>
+          <div class="preco"><em>R$ 35</em></div>
+          <button class="botao roxo alternar" aria-pressed="false">Adicionar</button>
+        </article>
+
+        <article class="servico" data-id="outro" data-cat="pc" data-nome="Outro serviço (conte no direct)">
+          <div class="icone" aria-hidden="true">💬</div>
+          <h3>Outro problema?</h3>
+          <p>Não achou o que precisa? Conte o caso e a gente vê como ajudar.</p>
+          <div class="preco"><em>A combinar</em></div>
+          <button class="botao roxo alternar" aria-pressed="false">Adicionar</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- RESUMO DO ORÇAMENTO -->
+    <section class="resumo" id="resumo" aria-live="polite">
+      <h2>Seu orçamento</h2>
+      <div class="resumo-caixa">
+        <p class="vazio" id="vazio">Você ainda não escolheu nenhum serviço. Toque em <b>Adicionar</b> nos cartões acima.</p>
+        <ul id="itens"></ul>
+        <p class="aviso-promo" id="avisoPromo" hidden>🎉 Promoção aplicada: você economiza <b>R$ 20</b>!</p>
+        <p class="combinar" id="combinar" hidden></p>
+        <div class="total" id="totalBox" hidden>Total: <strong id="total">R$ 0</strong></div>
+        <div class="botoes">
+          <a class="botao amarelo" id="direct" href="https://ig.me/m/umabyte_" target="_blank" rel="noopener">Enviar no direct</a>
+          <button class="botao roxo" id="copiar" type="button">Copiar resumo</button>
+          <button class="botao escuro" id="limpar" type="button">Limpar tudo</button>
+        </div>
+        <p class="nota" id="nota">Ao tocar em "Enviar no direct", o resumo é copiado. Cole na conversa do Instagram.</p>
+      </div>
+      <p class="nota">Os valores de diagnóstico e limpeza valem para atendimento padrão. Casos específicos são avaliados antes de confirmar.</p>
+    </section>
+
+    <section class="contato">
+      <h2>Ficou com dúvida?</h2>
+      <p>Tecnologia com paixão, criatividade com propósito.<br>📍 Atendo na Zona Leste de SP.</p>
+      <div class="botoes">
+        <a class="botao roxo" href="https://ig.me/m/umabyte_" target="_blank" rel="noopener">Chamar no Direct</a>
+        <a class="botao escuro" href="index.html">← Voltar ao início</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- BARRA FLUTUANTE: aparece quando há itens escolhidos -->
+  <a class="barra" id="barra" href="#resumo" hidden>
+    <span id="barraTexto">0 itens</span>
+    <strong id="barraTotal">R$ 0</strong>
+    <span class="barra-ver">Ver orçamento ↓</span>
+  </a>
+
+  <div class="aviso-copia" id="toast" role="status"></div>
+
+  <footer><img src="img/curioso.webp" alt="" width="535" height="548">UmaByte • @umabyte_</footer>
+
+  <script src="servicos.js"></script>
+</body>
+</html>
