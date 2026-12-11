@@ -4,7 +4,7 @@ Site de uma página da **UmaByte**, serviço de manutenção e montagem de compu
 
 🔗 **Ver ao vivo:** https://github.com/eduardo-carvalho-lab/UmaByte-Site-Oficial
 
-![Prévia do site no computador](UmaByte-Site-Oficial/docs/previa-pc.png)
+![Prévia do site no computador](umabyte-site/docs/previa-pc.png)
 
 ## O que tem no site
 - Layout responsivo, para PC e celular
